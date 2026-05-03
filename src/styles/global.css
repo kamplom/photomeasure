@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Barlow+Condensed:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Core palette */
+  --color-background: #F5F4F2;
+  --color-surface: #FFFFFF;
+  --color-canvas-bg: #1A1A1A;
+
+  /* Accent */
+  --color-accent: #C8201C;
+  --color-accent-hover: #A81917;
+
+  /* Text */
+  --color-text-main: #161514;
+  --color-text-secondary: #6B6864;
+  --color-text-muted: #9E9A96;
+
+  /* Borders */
+  --color-border: #D4D1CD;
+  --color-border-strong: #A09C98;
+
+  /* Semantic */
+  --color-primary: #C8201C;
+  --color-success: #1A7A4A;
+
+  /* Typography */
+  --font-sans: 'Barlow', sans-serif;
+  --font-condensed: 'Barlow Condensed', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background: var(--color-background);
+  color: var(--color-text-main);
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[class*='text-[8px]'] { font-size: 9px !important; }
+[class*='text-[9px]'] { font-size: 10px !important; }
+[class*='text-[10px]'] { font-size: 11px !important; }
+[class*='text-[11px]'] { font-size: 12px !important; }
+
+/* Utility: uppercase label style matching reference image */
+.label-caps {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+/* Utility: mono data display */
+.data-mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+}
+
+/* Thin scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-border-strong); }

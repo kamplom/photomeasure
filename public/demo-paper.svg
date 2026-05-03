@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#272522"/>
+      <stop offset="100%" stop-color="#171615"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdfcf9"/>
+      <stop offset="100%" stop-color="#f2f0eb"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+
+  <polygon points="300,150 1230,220 1170,930 380,880" fill="url(#paper)" filter="url(#shadow)"/>
+
+  <g opacity="0.65" stroke="#d9d6cf" stroke-width="2">
+    <line x1="420" y1="290" x2="1170" y2="348"/>
+    <line x1="410" y1="380" x2="1160" y2="438"/>
+    <line x1="402" y1="470" x2="1152" y2="528"/>
+    <line x1="394" y1="560" x2="1144" y2="618"/>
+    <line x1="386" y1="650" x2="1136" y2="708"/>
+    <line x1="378" y1="740" x2="1128" y2="798"/>
+  </g>
+
+  <rect x="442" y="248" width="250" height="54" fill="#161514"/>
+  <text x="462" y="284" fill="#ffffff" font-size="28" font-family="'JetBrains Mono', monospace" letter-spacing="2">DEMO SHEET</text>
+
+  <g font-family="'JetBrains Mono', monospace" font-size="36" fill="#b31f1c">
+    <text x="500" y="435">85.6 mm</text>
+    <text x="720" y="650">121.3 mm</text>
+    <text x="590" y="808">47.2 mm</text>
+  </g>
+
+  <circle cx="100" cy="1000" r="34" fill="#c8201c" opacity="0.85"/>
+  <circle cx="180" cy="1020" r="18" fill="#ffffff" opacity="0.15"/>
+</svg>
